@@ -1,0 +1,25 @@
+{
+  "name": "madebyfreya",
+  "version": "1.0.0",
+  "description": "MadeByFreya - a private desktop vault for your photos and videos, stored entirely in the browser engine (IndexedDB).",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.freya.madebyfreya",
+    "productName": "MadeByFreya",
+    "win": {
+      "target": "nsis"
+    },
+    "files": [
+      "main.js",
+      "index.html"
+    ]
+  }
+}
